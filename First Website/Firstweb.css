@@ -1,0 +1,25 @@
+/*
+Widths:
+Mobile=576pixels
+Tablet=768pixels
+Laptop=992pixels
+Desktop=1200pixels
+*/
+
+@media screen and (max-width:768px){
+    body{
+        background-color:lightcoral;
+    }
+}
+
+@media screen and ((min-width:769px) and (max-width:992px)){
+    body{
+        background-color:skyblue; 
+    }
+}
+
+@media screen and (min-width:993px){
+    body{
+        background-color:lightyellow;
+    }
+}
